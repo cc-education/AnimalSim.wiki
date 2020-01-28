@@ -2,7 +2,7 @@
 
 Teaser: (offen)
 
-1. [Einleitung](https://github.com/cc-education/AnimalSim/wiki/Einleitung)---Einleitung
+1. [Einleitung](https://github.com/cc-education/AnimalSim/wiki/Einleitung)
 2. [Reihenplanung](https://github.com/cc-education/AnimalSim/wiki/Reihenplanung-(Organisation)---Aufgabenstellungen)
 
 Mikroplanung/ Einzelne Kurse
