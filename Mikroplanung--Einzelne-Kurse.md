@@ -7,7 +7,7 @@
 
 # 3D-Modellierung & 3D-Druck 
 
-Die 3D-Modellierung und der 3D-Druck bilden nicht nur in moderner Fertigungstechnik, technischer Entwicklung und wissenschaftlicher Forschung eine zunehmend prominentere Rolle, sondern sollte auch Einzug in die moderne Didaktik schulischen Unterrichts finden. Von vielen noch oft stiefmütterlich als technische > Spielerei < abgetan, bietet die Modellierung von 3D-Objekten und der spätere Druck eine enorme Bandbreite an für die Schüler/innen interessanten fächerübergreifenden Entwicklungsmöglichkeiten. So können die Schüler/innen sich von komplexen visuellen und technischen Problemlösungsstrategien bishin zu kommunikativer und kooperativer Arbeit im Team ausprobieren.
+Die 3D-Modellierung und der 3D-Druck bilden nicht nur in moderner Fertigungstechnik, technischer Entwicklung und wissenschaftlicher Forschung eine zunehmend prominentere Rolle, sondern hält auch Einzug in die moderne Didaktik schulischen Unterrichts. Von vielen noch oft stiefmütterlich als technische > Spielerei < abgetan, bietet die Modellierung von 3D-Objekten und der spätere Druck eine enorme Bandbreite an für die Schüler/innen interessanten fächerübergreifenden Entwicklungsmöglichkeiten. So sind die Schüler/innen vor komplexen visuellen und technischen Probleme gestellt, die sie - bei passendem Setting - selbstgesteuert und selbstbestimmt lösen können. Ist der Druck - wie in unserem Fall - zudem fächer- und stufenübergreifend mit anderen Teilbereichen des naturwissenschaftlich-technischen Zweigs verknüpft, können sich die Schüler/innen zudem in kommunikativer und kooperativer Arbeit im Team ausprobieren.
 
 ## Warum in unserem Projekt 3D-Modellierung und 3D-Druck Verwendung fand 
 
