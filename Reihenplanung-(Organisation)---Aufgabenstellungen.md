@@ -10,3 +10,8 @@ Neben der projektinternen Vernetzung von Frau Andrea Heisele, Jaqueline Anthes u
 
 
 ## schulexterne Kooperation
+
+
+# Didaktischer Kommentar 
+
+MKR NRW???
