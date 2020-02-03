@@ -19,12 +19,20 @@ Drittens bietet dieses Projekt den Schüler/innen  eine hervorragende Möglichke
 
 ## TinkerCad - ein intuitives, schülerfreundliches und Cloudbasiertes 3D-Modellierungsprogramm 
 
+TinkerCAD 
+
+drei Gründe: 
+- cloudbasiert, keine Probleme mit fremdgehosteten Schulrechnern 
+- Organisation durch Klassencode, keine eigene Anmeldung, jederzeit Einsicht in die Ergebnisse
+- intuitiver Zugang, Aufbau durch geometrische Figuren, "solid" oder "Bohrung"
+
 finales Modell mit ungruppierten (a) und gruppierten (b) Elementen
 
 ## Der 3D-Druck - Kooperation mit der Stadtbibliothek Köln 
 
-Bodo Pohla und Christine Kern vom Makerspace der Stadtblbiothek Köln. Makerbot Replica+. Thermofilament - bei Normaltemperatur rot, ab 30°C weiß - und fluorezierendes, d.h. im dunkel leuchtendes Filamet.
+Bodo Pohla und Christine Kern vom Makerspace der Stadtblbiothek Köln. Makerbot Replica+. Thermofilament - bei Normaltemperatur rot, ab 30°C weiß - und fluorezierendes, d.h. im dunkel leuchtendes Filamet. Nahezu 100% Infill 
 
 ## Von Erfolgserlebnissen und Schwierigkeiten - Verbau der Sensorik in unserem 3D-Modell
+
 
 
