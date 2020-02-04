@@ -17,9 +17,15 @@ Zweitens ermöglicht der 3D-Druck insbesondere eine zusätzliche materialisierte
 
 Drittens bietet dieses Projekt den Schüler/innen  eine hervorragende Möglichkeit, sich mit dem zukunftsorientiertem Themenbereich > 3D-Modellierung und 3D-Druck <  auseinanderzusetzen. Hervorragend, da in diesem Fall dieser Themenbereich niemals losgelöst, sondern immer als vermitteltender Teil innerhalb eines den Alltag bereicherden Systems gedacht wird. Die Automatisierung des Stressverhaltens einer Wespe bietet also ein praxisnahes, sinnvolles und für die Schüler*innen nachvollziehbares Anwendungsbeispiel der 3D-Modellierung und dem sich anschließendem 3D-Druck. 
 
-## TinkerCad - ein intuitives, schülerfreundliches und Cloudbasiertes 3D-Modellierungsprogramm 
+## TinkerCad - ein intuitives, schülerfreundliches und cloudbasiertes 3D-Modellierungsprogramm 
 
-TinkerCAD 
+Auf der Suche nach einem für die Schüler/innen geeigneten und leicht zugänglichen Tool, um 3D-Modelle selbst zu kreieren und zu entwickeln, gab es jede Menge zur Verfügung stehende Software. Von Sketch-Up, einem cloudbasierten Browser-3D-Modellierungs-Tool bis hin zu Open-Source Giganten wie Blender stach ein besonderes Konzept heraus: TinkerCAD. Für dieses Programm sprechen mindestens drei Gründe: 
+
+Erstens ist TinkerCAD cloud- und browserbasiert. Auf diese Weise ist man als schulische Institution nicht darauf angewiesen, dass Fremdsoftware auf den meist fremd gehosteten Schulrechnern installiert wird. Außerdem können aso die Schüler/innen - bei Interesse - auch von Zuhause über jedwedes internetfähiges Endgerät auf ihre Ergebnisse und die 3D-Modellierungssoftware zugreifen.     
+
+Zweitens ist TinkerCAD perfekt für den schulischen Alltag konstruiert. Eine Anmeldung über E-Mail-Adresse und Passwort muss nur die Lehrkraft vornehmen. Die Schüler/innen wiederum greifen über einen generierten Klassencode in Form einer mehrstelligen zufälligen Zahl und zuvor erstelle Nutzer mit Spitznamen auf TinkerCAD zu. Die Nutzer werden dabei von der Lehrkraft erstellt, wobei es selbstredend nicht notwendig ist, Klarnamen anzunehmen. Um die aktuellen Datenschutzbestimmungen einzuhalten reicht es dabei völlig, eigene Namen zu finden oder zu erstellen oder aber einfach die Anfangsbuchstaben des Vornamens zu nehmen. 
+
+Letztens bietet TinkerCAD einen intuitiven Zugang zur 3D-Modellierung 
 
 drei Gründe: 
 - cloudbasiert, keine Probleme mit fremdgehosteten Schulrechnern 
