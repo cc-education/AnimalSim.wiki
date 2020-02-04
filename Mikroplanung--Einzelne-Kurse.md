@@ -27,12 +27,15 @@ Zweitens ist TinkerCAD perfekt für den schulischen Alltag konstruiert. Eine Anm
 
 Letztens bietet TinkerCAD einen intuitiven, für die Schüler/innen leicht zu begreifenden Zugang zur 3D-Modellierung. Der Aufbau eines 3D-Modelles erfolgt dabei durch einfache geometrische Objekte wie Quader, Pyramiden oder Zylinder. Jede geometrische Figur kann dabei zwei Zustände haben: sie kann >solide< sein oder als >Bohrung< fungieren. Als Beispiel: soll ein Quader mit einem kreiförmig-zylindrischen Loch in der Mitte konstruiert werden. Wird einfach ein Zylinder der passende Größe als Bohrung definiert und in einen als solide angegebenen Quader geschoben. Gruppiert man die Objekte zu einem Objekt, nimmt TinkerCad die Bohrung vor. 
 
-Bild 1 / Bild 2
-finales Modell mit ungruppierten (a) und gruppierten (b) Elementen
+Bild 1 / Bild 2 
+finales Modell mit ungruppierten (a) und gruppierten (b) Elementen. Insbesondere in Bild (b) gut zu erkennen, sind die Quader, die als Bohrung definiert sind und bei Gruppierung aller Elemente die eingeschlossenen Objektteile ausschneiden (Bild (a)).
 
 ## Der 3D-Druck - Kooperation mit der Stadtbibliothek Köln 
 
-Bodo Pohla und Christine Kern vom Makerspace der Stadtblbiothek Köln. Makerbot Replica+. Thermofilament - bei Normaltemperatur rot, ab 30°C weiß - und fluorezierendes, d.h. im dunkel leuchtendes Filamet. Nahezu 100% Infill 
+Als größte Schwierigkeit und neben den sonstigen, organisatorischen Herausforderungen gestaltete sich der Druck des erstellten 3D-Modells. Hierbei lieferten Christine Kern und Bodo Pohla von unserem Kooperationspartner, der Stadtbibliothek Köln, nicht nur das benötigte Material, sondern investierten auch enorm viel Zeit und Sachverstand in den 3D-Druck unsere Exponats. Besonders bemerkenswert war dabei die vollkommen unkomplizierte Kommunikation, die für ein solch großes Projekt immer und überall nötig ist. So waren die Modelle dank der ständigen Arbeit von Frau Kern und Herrn Pohla innerhalb weniger Tage fertig (und das bei Druckzeiten von mehreren Stunden pro Modell). 
+
+Zudem lieferten unsere Kooperationspartner auch fur unsere Zwecke hervorragend geeignetes PLA Filament. So besteht der Körper der Wespe aus sogenanntem Thermofilament. Dieses Material ändert bei Wärmeveränderung die Farb - in unserem Fall ist es bei Normaltemperatur rot und wird bei Temperaturen über 30°C weiß. Die Flügel wiederum bestehen aus einem im dunkeln leuchtendes PLA; auf diese Weise konnte wir auch das Verhalten der Wepse in der Nacht simulieren - die im dunkeln leuchtenden Flügel symbolisieren dabei den Flug in ihr heimisches Nest.
+
 
 ## Von Erfolgserlebnissen und Schwierigkeiten - Verbau der Sensorik in unserem 3D-Modell
 
