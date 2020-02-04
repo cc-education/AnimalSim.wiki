@@ -27,11 +27,7 @@ Zweitens ist TinkerCAD perfekt für den schulischen Alltag konstruiert. Eine Anm
 
 Letztens bietet TinkerCAD einen intuitiven, für die Schüler/innen leicht zu begreifenden Zugang zur 3D-Modellierung. Der Aufbau eines 3D-Modelles erfolgt dabei durch einfache geometrische Objekte wie Quader, Pyramiden oder Zylinder. Jede geometrische Figur kann dabei zwei Zustände haben: sie kann >solide< sein oder als >Bohrung< fungieren. Als Beispiel: soll ein Quader mit einem kreiförmig-zylindrischen Loch in der Mitte konstruiert werden. Wird einfach ein Zylinder der passende Größe als Bohrung definiert und in einen als solide angegebenen Quader geschoben. Gruppiert man die Objekte zu einem Objekt, nimmt TinkerCad die Bohrung vor. 
 
-drei Gründe: 
-- cloudbasiert, keine Probleme mit fremdgehosteten Schulrechnern 
-- Organisation durch Klassencode, keine eigene Anmeldung, jederzeit Einsicht in die Ergebnisse
-- intuitiver Zugang, Aufbau durch geometrische Figuren, "solid" oder "Bohrung"
-
+Bild 1 / Bild 2
 finales Modell mit ungruppierten (a) und gruppierten (b) Elementen
 
 ## Der 3D-Druck - Kooperation mit der Stadtbibliothek Köln 
