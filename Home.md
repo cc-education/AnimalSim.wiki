@@ -1,4 +1,4 @@
-![test](Dom auf dem Boden.jpeg)# Teaser
+# Teaser
 
 Lieber Florian,
 
@@ -8,7 +8,7 @@ _Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula
 
 Ich habe rechts ein Side-Bar-Menü zu den einzelnen Beiträgen erstellt :)
 
-[![](Dom auf dem Boden.jpeg)]
+![](https://www.rosen.de/media/image/05/7d/6d/imagepGvcUU_600x600.jpg)
 
 
 
