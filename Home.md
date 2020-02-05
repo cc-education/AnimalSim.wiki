@@ -8,7 +8,7 @@ _Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula
 
 Ich habe rechts ein Side-Bar-Menü zu den einzelnen Beiträgen erstellt :)
 
-![](https://www.rosen.de/media/image/05/7d/6d/imagepGvcUU_600x600.jpg)
+![](Dom Turm.jpeg)
 
 
 
