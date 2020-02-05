@@ -1,6 +1,9 @@
 # NW-Kurs
 # Diff-IT (8)
 # Diff-IT (9)
+
+Knapper Zeitplan. 3D-Modelierung erschreckte sich in erster Planung nur über 4 Doppelstunden. 
+
 # Kooperationspartner
 
 ## schulinterne Kooperation
@@ -11,6 +14,9 @@ Neben der projektinternen Vernetzung von Frau Andrea Heisele, Jaqueline Anthes u
 
 ## schulexterne Kooperation
 
+Rheinische Fachhochschule 
+
+Stadtbibliothek Köln
 
 # Didaktischer Kommentar 
 
