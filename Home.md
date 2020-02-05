@@ -2,7 +2,7 @@
 
 Lieber Florian,
 
-Schüler\*innen
+Schüler\`innen
 
 hier soll ein zusammenfassender Text der Länge 500 Zeichen (inkl. Leerzeichen) entstehen. Das sieht dann so aus:
 
