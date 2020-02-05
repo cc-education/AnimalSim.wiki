@@ -8,7 +8,7 @@ _Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula
 
 Ich habe rechts ein Side-Bar-Menü zu den einzelnen Beiträgen erstellt :)
 
-![](Dom auf dem Boden.jpeg)
+[![](Dom auf dem Boden.jpeg)]
 
 
 
