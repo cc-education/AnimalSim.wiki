@@ -42,6 +42,19 @@ Zudem lieferten unsere Kooperationspartner auch fur unsere Zwecke hervorragend g
 
 ## Von Erfolgserlebnissen und Schwierigkeiten - Verbau der Sensorik in unserem 3D-Modell
 
+-Ursprünglich 3D-Druck des Sockels
+
+-Dauer des Druck zwischen 14 Std. und 2. Tagen und 8 Std. 
+
+-AUs Zeit- und Sicherheitsgründen Stadtbib abgelehnt 
+
 ![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/screenshot_sockel.jpg)
 ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu lange gedauert, sodass der Sockel verändert werden musste.
+
+-Neuer Ansatz -> Wahlbox Abänderung 
+
+drei Gründe
+1. Preis-Leistungsverhältnis, Dauer des Entwurfs 
+2. 3D-Druck der WEpse mehr im Vordergrund
+3. Chance - Anderer Schwerpunkt -> Präsentation der MCU der Sensebox, nicht mehr verstecken 
 
