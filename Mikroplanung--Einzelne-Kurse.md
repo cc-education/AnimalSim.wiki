@@ -42,7 +42,6 @@ Zudem lieferten unsere Kooperationspartner auch fur unsere Zwecke hervorragend g
 
 ## Von Erfolgserlebnissen und Schwierigkeiten - Verbau der Sensorik in unserem 3D-Modell
 
-[![An old rock in the desert](/assets/images/shiprock.jpg "Shiprock, New Mexico by Beau Rogers")]https://user-images.githubusercontent.com/921609/56427567-499a6000-62b4-11e9-9576-a78e7e76c13c.png
-
-
+![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/screenshot_sockel.jpg)
+ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu lange gedauert, sodass der Sockel verändert werden musste.
 
