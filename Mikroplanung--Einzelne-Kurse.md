@@ -42,7 +42,8 @@ Zudem lieferten unsere Kooperationspartner auch fur unsere Zwecke hervorragend g
 
 ## Von Erfolgserlebnissen und Schwierigkeiten - Verbau der Sensorik in unserem 3D-Modell
 
--Ursprünglich 3D-Druck des Sockels (siehe Abbildung 2)
+Die ursprünglich geplante Pränsetation des Exponats beinhaltete einen 3D gedruckten Sockel. In diesem sollte die gesamte Sensoriksteuerung untergebracht werden. Die Außenwände dieses Sockels sollte wiederum den Projektitel und die wichtigsten Kooperationspartner zeigen. Auf dieser "Box" wiederum sollte auf einer Säule das eigentliche Exponat thronen (siehe Abbildung 2).  
+
 
 -Dauer des Druck zwischen 14 Std. und 2. Tagen und 8 Std. 
 
