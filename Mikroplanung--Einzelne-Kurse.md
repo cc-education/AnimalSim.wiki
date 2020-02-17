@@ -42,18 +42,18 @@ Zudem lieferten unsere Kooperationspartner auch fur unsere Zwecke hervorragend g
 
 ## Von Erfolgserlebnissen und Schwierigkeiten - Verbau der Sensorik in unserem 3D-Modell
 
--Ursprünglich 3D-Druck des Sockels
+-Ursprünglich 3D-Druck des Sockels (siehe Abbildung 2)
 
 -Dauer des Druck zwischen 14 Std. und 2. Tagen und 8 Std. 
 
 -AUs Zeit- und Sicherheitsgründen Stadtbib abgelehnt 
 
 ![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/screenshot_sockel.jpg)
-ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu lange gedauert, sodass der Sockel verändert werden musste.
+Abbildung 2: ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu lange gedauert, sodass der Sockel verändert werden musste.
 
--Neuer Ansatz -> Wahlbox Abänderung 
+-Neuer Ansatz -> Wahlbox Abänderung  (siehe Abbildung 3)
 
-![neuer_Versuch](https://raw.githubusercontent.com/cc-education/AnimalSim/master/IMG_0779_klein.jpg)
+Abbildung 3: ![neuer_Versuch](https://raw.githubusercontent.com/cc-education/AnimalSim/master/IMG_0779_klein.jpg)
 
 drei Gründe
 1. Preis-Leistungsverhältnis, Dauer des Entwurfs 
