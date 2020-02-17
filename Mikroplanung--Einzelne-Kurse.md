@@ -53,6 +53,8 @@ ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu lange gedauert
 
 -Neuer Ansatz -> Wahlbox Abänderung 
 
+![neuer_Versuch](https://raw.githubusercontent.com/cc-education/AnimalSim/master/IMG_0779_klein.jpg)
+
 drei Gründe
 1. Preis-Leistungsverhältnis, Dauer des Entwurfs 
 2. 3D-Druck der WEpse mehr im Vordergrund
