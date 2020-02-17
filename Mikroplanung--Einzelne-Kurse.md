@@ -45,7 +45,7 @@ Zudem lieferten unsere Kooperationspartner auch fur unsere Zwecke hervorragend g
 Die ursprünglich geplante Pränsetation des Exponats beinhaltete einen 3D gedruckten Sockel. In diesem sollte die gesamte Sensoriksteuerung untergebracht werden. Die Außenwände dieses Sockels sollte wiederum den Projektitel und die wichtigsten Kooperationspartner zeigen. Auf dieser "Box" wiederum sollte auf einer Säule das eigentliche Exponat thronen (siehe Abbildung 2).  
 
 ![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/screenshot_sockel.jpg)
-Abbildung 2: Das ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu lange gedauert, sodass der Sockel verändert werden musste.
+Abbildung 2: Das ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu lange gedauert, sodass ein andere Formder Präsentation gefunden werden musste.
 
 Der Druck dieses Sockels hätte allerdings zwischen 14. Stunden (für den 3D-Drucker unseres Kooperationspartners Stadtbibliothek Köln) und 2 Tagen und 8 Stunden (heimischer amteuerhafter 3D-Drucker) gedauert, sodass aus Zeit-und sicherheitstechnischen Gründen auf einen 3D gedruckten Sockel verzichtet werden musste. 
 
