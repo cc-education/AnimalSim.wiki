@@ -53,7 +53,8 @@ Abbildung 2: ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch zu l
 
 -Neuer Ansatz -> Wahlbox Abänderung  (siehe Abbildung 3)
 
-Abbildung 3: ![neuer_Versuch](https://raw.githubusercontent.com/cc-education/AnimalSim/master/IMG_0779_klein.jpg)
+![neuer_Versuch](https://raw.githubusercontent.com/cc-education/AnimalSim/master/IMG_0779_klein.jpg)
+Abbildung 3: Zwischenstand des Exponats. Die Wahlbox für unsere Zwecke angepasst. Die MCU der Sensebox und der Feinstaubsensor wurden >frei-schwebend< montiert, um sie in Szene zu setzen. Das Modell wiederum wurde auf der Box montiert. Die Sensorik wurde in diesem Schritt weder montiert noch verkabelt. 
 
 drei Gründe
 1. Preis-Leistungsverhältnis, Dauer des Entwurfs 
