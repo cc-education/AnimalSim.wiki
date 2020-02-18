@@ -20,10 +20,8 @@ Diese Rollen sollten jedoch nur Verantwortlichkeiten und keine festen Arbeitsber
 
 Interessant war, dass eine Kooperation aber nicht nur durch die Struktur der Lehrkraft, sondern auch durch gruppeninterne Dynamik eingebracht wurde. So war es "natürliche" Entwicklung innerhalb der Gruppen, dass innerhalb der 3D-Modellierung das Modell auch inhaltlich aufgeteilt wurde. Eine Person machte den Kopf der Wespe, eine andere den Körper und wiederum eine andere Person die Beine, Fühler und Flügel. Neben der daraus zwigend resultierenden Kooperation, reflektierten die Schüler\*innen während der Dokumentation innerhalb des Blogs nicht nur eine enorme inhaltliche Entlastung, sondern zugleich das Potenzial, das 3D-Modell der Wespe detailierter zu entwickeln. 
 
-* erste 3D-Modelle am heimischen 3D-Drucker gedruckt -> Motivation, Aufzeigen von SChwierigkeiten beim 3D-Drucken -> Differenz zwischen 3D-Modell und 3D-Druck
-* Arbeit an der Wespe -> kooperative Gruppenarbeit -> feste Rollenverteilung, Blogger, Gruppenleiter, Spion 3D-Modellierer, interne Aufteilung von Inhalten durch eigene gruppeninterne Dynamik, 
 * Bei Schwierigkeiten -> Aufgabe des Spions sich Tipps bei anderen Gruppen zu erhalten, Lehrkraft nur allerletzter Ansprechpartner 
-* 
+
 
 
 Block 3: Zusammenbau & Bloggen - Zeit: 4 Unterrichtsstunden
