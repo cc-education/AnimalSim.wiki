@@ -7,6 +7,49 @@
 
 **Die Unterrichtsreihe eignet sich aus diesem Grunde neben der Vermittlung relevanter informatorischer Inhalte gezielt für die Medienkompetenzförderung im Sinne des [Medienkompetenzrahmens NRW](https://medienkompetenzrahmen.nrw/medienkompetenzrahmen-nrw/): Alle sechs [Kompetenzbereiche](https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2019_06_Final.pdf) werden in hohem Maße Bereichen gestärkt.**
 
+## Ziele der Unterrichtsreihe
+Die Ziele der Unterrichtsreihe decken sich mit denen auf den [Seiten der SenseBox](https://sensebox.de/docs/lehrkraefte_senseBox_de.pdf) definierten grundlegenden Ziele des Microcontrollers und werden hier zitiert und ergänzt:
+
+* Erlernen der Grundlagen der Programmierung (über den Informatikunterricht hinaus)
+* Eigenständige Erfassung und Auswertung von Umweltdaten
+* Förderung der Umweltbildung
+* Sensibilisierung für die Auswirkung von veränderten Umweltbedingung auf Lebewesen unserer Lebenswelt
+* Erweiterung fächerübergreifender Denk- und Sichtweisen
+* Jahrgangsstufenübergreifende Kollaborationen
+* Umgang mit digitalen Medien und Werkzeugen 
+
+## Didaktische Konzeption
+Die 20 Schüler\*innen hatten zum Zeitpunkt der Durchführung erstmalig in ihrer Schulkariere seit fünf Monaten Informatik-Unterricht. Ihre Programmierkenntnisse sind deswegen als basal einzustufen. Mit Hilfe der Programmierumgebung Sonic Pi ("\Audible Programming\") hatten sie bereits den Einsatz von Kontrollstrukturen erlernt und eingesetzt. Die Verwendung von Variablen sowie die  Ausgabe von Strings haben sie im Rahmen des Projekts neu erlernt.
+Aus diesem Grunde war für die Wahl des Systems relevant, dass sich die MCU über eine block-basierte Programmierung ansteuern ließ, um den Schüler\*innen die Programmierung zu erleichtern.
+Die Arduino-Blockly hat sich für unsere Zwecke äußerst bewährt: Die Oberfläche lässt sich leicht bedienen, ist sehr gut dokumentiert und die Ansteuerung der Sensoren funktioniert fehlerfrei. Die Schüler\*innen kamen sehr schnell zu Ergebnissen und haben nach eigenen Angaben Spaß an der Programmierung gehabt.
+
+Wie jede Lerngruppe ist diese sehr heterogen und die Interessensschwerpunkte verschieden. Deswegen wurde eine umfangreiche Materialsammlung (Lernkarten, Erklärvideos, Musterlösungen) online bereit gestellt. Dies hat die Schüler\*innen darüber hinaus in der selbstgesteuerten und eigenverantwortlichen Gruppenarbeiten unterstützt.
+
+Vielen Schüler\*innen ist die schriftliche Dokumentation und adressatengerechte Präsentation der eigenen Arbeitsschritte schwer gefallen. Das Verfassen von Blog-Artikeln hat allerdings eine hohe Motivation dargestellt. Methoden der Deutsch-Didaktik ("Schreib-Werkstatt") empfehlen sich hier.
+
+Alle von den Schüler\*innen dieses Kurses verfassten Artikel wurden im Blog mit dem Label "Simulation der Sensorik" versehen.
+
+## Digitale Werkzeuge
+### SenseBox
+Für die Realisierung der Simulation einer Wespe mittels eines Microcontrollers haben wir uns für die SenseBox entschieden.
+> Die senseBox:edu ist ein Elektronikbausatz für Schulen, Universitäten und Bildungseinrichtungen, bei dem das Experimentieren und Programmieren unter Einsatz von Sensoren im Vordergrund steht. Neben einer programmierbaren Open-Source Mikrocontrollereinheit (MCU), die Arduino kompatibel ist, sind Sensoren, Bauteile zur Übertragung von Daten ins Internet und weiteres Zubehör im Lieferumfang enthalten. Mit der senseBox:edu können Grundlagen der Informatik an realen Problemstellungen aus dem gesamten MINT-Bereich erlernt sowie eigene Messgeräte für verschiedene Zwecke mit wenig Aufwand gebaut und programmiert werden. Sensoren für die Messung von verschiedenen Umweltphänomenen wie Temperatur, Luftfeuchtigkeit, Luftdruck, Beleuchtungsstärke, UV-Strahlung, Lautstärke, Distanzen (per Ultraschallsensor) sowie Neigung und Ausrichtung ermöglichen ein kreatives Arbeiten an einer Vielzahl von Fragestellungen.
+ 
+Insgesamt wurden folgende Hardware-Komponenten angeschafft und verwendet:
+* Fünf SenseBox-MCUs für das Programmieren in Teams (4 Schüler*innen pro Gruppe)
+* Fünf OLED-Displays
+* Luftdruck-Sensor
+* Bodenfeuchtigkeitssensor
+* Temperatur- und Luftfeuchtigkeitssensor
+* Feinstaubsensor 
+* UV-/ Helligkeitssensor
+* RGB-LEDs
+* Breadboards
+* Jumper Kabel
+
+### Webseite und Blog
+Webseite und Blog wurden mit Hilfe des cloudbasierten CMS wix.com erstellt und administriert. Alle Schüler\*innen hatten ihren eigenen Zugang und Rechte als Blog-Autor\*in.
+Die Webseite, in die der Blog-Teil eingebettet ist, wurde von uns Lehrkräften in Hinblick auf Inhalte und Struktur entwickelt.
+
 ## Struktur der Unterrichtsreihe
 
 In der folgenden Übersicht finden Sie die Makroplanung der Reihe mit allen verwendeten Arbeitsmaterialien und Produkten der Schüler\*innen.
@@ -26,8 +69,6 @@ Einheit        | Dauer und Arbeitsform         | Thema  | Material/ Aufgabenstel
 | 8     | 1 Stunde, Plenum, Gruppenarbeit | Übergabe der fertigen Sensorik an den Diff-Kurs IT der Jahrgangsstufe 9 (3D-Druck) |  |   | **M**: 3.1, 4.1<br>**I**: Kommunizieren und Kooperieren|
 | 9     | 1 Doppelstunde, kursübergreifende Gruppenarbeit | Erarbeitung einer gemeinsamen Bühnenpräsentation zur Vorstellung des Exponats |  |[Folien Bühnenpräsentation](https://github.com/cc-education/AnimalSim/blob/master/KAS_Präsentation_AnimalSim.pdf)   | **M**: 3.1, 4.1<br>**I**: Kommunizieren und Kooperieren|
 |10|Gemeinsame Kursübergreifende Abschlussveranstaltung mit Bühnenpräsentation |
-
-Mit Hilfe der Programmierumgebung Sonic Pi hatten sie bereits den Einsatz von Kontrollstrukturen erlernt und eingesetzt. Die Verwendung von Variablen sowie die  Ausgabe von Strings haben sie im Rahmen des Projekts neu erlernt.
 
 # Diff-IT (9)
 
