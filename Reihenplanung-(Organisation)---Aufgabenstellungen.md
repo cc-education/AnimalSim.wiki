@@ -12,8 +12,7 @@
 In der folgenden Übersicht finden Sie die Makroplanung der Reihe mit allen verwendeten Arbeitsmaterialien und Produkten der Schüler\*innen.
 Der besseren Lesbarkeit halber können Sie sich das [Reihen-Übersichtsraster](https://github.com/cc-education/AnimalSim/blob/master/Reihenplanung%20Diff-8%20IF.pdf) als PDF herunterladen.
 
-Insgesamt 
-
+Als Kooperationspartner für diese Reihe stand das Schüler\*innen-Labor der Rheinischen FH unter der Leitung von Prof. Doost zur Verfügung, dem wir für die hilfreiche Unterstützung zusammen mit seinem Team danken.
 
 Einheit        | Dauer und Arbeitsform         | Thema  | Material/ Aufgabenstellung  | Produkt  | Kompetenzen: [(M)edienkomptetenzen](https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2019_06_Final.pdf), [(I)nformatik-Lehrplan](https://www.schulentwicklung.nrw.de/lehrplaene/lehrplannavigator-s-ii/gymnasiale-oberstufe/informatik/informatik-klp/kompetenzen/kompetenzen.html)  |
 | ------------- |:-------------:| -----:| -----:|-----:|-----:|
@@ -26,6 +25,7 @@ Einheit        | Dauer und Arbeitsform         | Thema  | Material/ Aufgabenstel
 | 7     | 1 Doppelstunde, Plenum, Gruppenarbeit | Zusammenfügung aller Teilergebnisse (insgesamt 5 Stress-Ampeln für 5 Sensoren) zu einem Gesamtergebnis |  |Blog-Artikel (fehlt)   | **M**: 6.2-6.4<br>**I**: Implementieren|
 | 8     | 1 Stunde, Plenum, Gruppenarbeit | Übergabe der fertigen Sensorik an den Diff-Kurs IT der Jahrgangsstufe 9 (3D-Druck) |  |   | **M**: 3.1, 4.1<br>**I**: Kommunizieren und Kooperieren|
 | 9     | 1 Doppelstunde, kursübergreifende Gruppenarbeit | Erarbeitung einer gemeinsamen Bühnenpräsentation zur Vorstellung des Exponats |  |[Folien Bühnenpräsentation](https://github.com/cc-education/AnimalSim/blob/master/KAS_Präsentation_AnimalSim.pdf)   | **M**: 3.1, 4.1<br>**I**: Kommunizieren und Kooperieren|
+|10|Gemeinsame Kursübergreifende Abschlussveranstaltung mit Bühnenpräsentation |
 
 Mit Hilfe der Programmierumgebung Sonic Pi hatten sie bereits den Einsatz von Kontrollstrukturen erlernt und eingesetzt. Die Verwendung von Variablen sowie die  Ausgabe von Strings haben sie im Rahmen des Projekts neu erlernt.
 
