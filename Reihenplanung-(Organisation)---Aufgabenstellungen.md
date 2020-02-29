@@ -1,7 +1,7 @@
 # NW-Kurs
 # Diff-IT (8)
-Die Simulation der Sensorik einer Wespe wurde von dem Differenzierungskurs der Jahrgangsstufe 8 modelliert und mit Hilfe der SenseBox - einer Arduino-kompatiblen MCU - sowie zugehöriger, speziell für die Messung von Umweltdaten entwickelten Sensoren implementiert. 
-Die insgesamt 20 Schüler*innen verfügten über Programmierkenntnisse auf Einsteiger*innen-Niveau.
+Die Simulation der Sensorik einer Wespe wurde von dem Differenzierungskurs Informatik der Jahrgangsstufe 8 modelliert und mit Hilfe der SenseBox - einer Arduino-kompatiblen MCU - sowie zugehöriger, speziell für die Messung von Umweltdaten entwickelten Sensoren implementiert. 
+Die insgesamt 20 Schüler\*innen verfügten über Programmierkenntnisse auf Einsteiger\*innen-Niveau.
 Ihre Arbeitsschritte und Ergebnisse haben sie schriftlich in Form von Blog-Artikeln zusammengefasst und durch Screenshots und Bilder illustriert. Darüber hinaus können ihre (Teil-) Ergebnisse für die Wiederverwendung aus dem Blog herunter geladen werden.
 Die Unterrichtsreihe eignet sich aus diesem Grunde neben der Vermittlung relevanter informatorischer Inhalte gezielt für die Medienkompetenzförderung im Sinne des [Medienkompetenzrahmens NRW](https://medienkompetenzrahmen.nrw/medienkompetenzrahmen-nrw/): Alle sechs [Kompetenzbereiche](https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2019_06_Final.pdf) werden in hohem Maße Bereichen gestärkt.
 
