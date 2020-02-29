@@ -2,14 +2,23 @@
 An dem Projekt sind insgesamt drei sogenannte "Differenzierungs-Kurse" der Jahrgangsstufen 8 und 9 beteiligt. Der Schaffensprozess vollzog sich in drei wesentlichen aufeinander aufbauenden Stufen wie folgende Grafik illustriert: 
 ![](https://github.com/cc-education/AnimalSim/blob/master/Arbeitsschritte.png) 
 
-Alle Kurse verfolgten gemeinsam folgende Unterrichtsziele:
+## verbindende Unterrichtsziele
 * Förderung der Umweltbildung
 * Sensibilisierung für die Auswirkung von veränderten Umweltbedingung auf Lebewesen unserer Lebenswelt
 * Erweiterung fächerübergreifender Denk- und Sichtweisen
 * Jahrgangsstufenübergreifende Kollaborationen
 * Umgang mit digitalen Medien und Werkzeugen 
 
-Besonders der Punkt "Umgang mit digitalen Medien und Werkzeugen" stand hier im Fokus: Die eigens für dieses Projekt programmierte Webseite mit eingebetteten Blog bildete eine schülerorientierte, leicht zu bedienende Plattform zum gemeinsamen kollaborativen Arbeiten über Fächer und Jahrgangsstufen hinweg.
+## Austausch und Kollaboration durch den Einsatz digitaler Medien
+Die eigens für dieses Projekt programmierte Webseite mit eingebetteten Blog bildete eine schülerorientierte, leicht zu bedienende Plattform zum gemeinsamen kollaborativen Arbeiten über Fächer und Jahrgangsstufen hinweg.
+
+Webseite und Blog wurden mit Hilfe des cloudbasierten CMS wix.com erstellt und administriert. Alle Schüler\*innen hatten ihren eigenen Zugang und Rechte als Blog-Autor\*in.
+Die Webseite, in die der Blog-Teil eingebettet ist, wurde von uns Lehrkräften in Hinblick auf Inhalte und Struktur entwickelt.
+
+## Förderung von Medienkompetenzen im Sinne des Medienkompetenzrahmens NRW
+Alle Unterrichtsreihen eignet sich insbesondere durch die Blog-Funktion der Projekt-Webseite neben der Vermittlung relevanter informatorischer und biologischer Inhalte gezielt für die Medienkompetenzförderung im Sinne des [Medienkompetenzrahmens NRW](https://medienkompetenzrahmen.nrw/medienkompetenzrahmen-nrw/): Alle sechs [Kompetenzbereiche](https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2019_06_Final.pdf) werden in hohem Maße Bereichen gestärkt. 
+
+In der den Übersichtsrastern der jeweiligen Makro-Planung sind die geförderten Medienkompetenzen aufgeführt.
 
 # NW-Kurs
 # Diff-IT (8)
@@ -17,8 +26,6 @@ Besonders der Punkt "Umgang mit digitalen Medien und Werkzeugen" stand hier im F
 
 **Die insgesamt 20 Schüler\*innen verfügten über Programmierkenntnisse auf Einsteiger\*innen-Niveau.**
 **Ihre Arbeitsschritte und Ergebnisse haben sie schriftlich in Form von Blog-Artikeln zusammengefasst, durch Screenshots und Bilder illustriert und kritisch reflektiert. Darüber hinaus können die (Teil-) Ergebnisse der Schüler\*innen für die Wiederverwendung aus dem Blog herunter geladen werden.**
-
-**Die Unterrichtsreihe eignet sich aus diesem Grunde neben der Vermittlung relevanter informatorischer Inhalte gezielt für die Medienkompetenzförderung im Sinne des [Medienkompetenzrahmens NRW](https://medienkompetenzrahmen.nrw/medienkompetenzrahmen-nrw/): Alle sechs [Kompetenzbereiche](https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2019_06_Final.pdf) werden in hohem Maße Bereichen gestärkt.**
 
 ## Ziele der Unterrichtsreihe
 Die Ziele der Unterrichtsreihe decken sich mit denen auf den [Seiten der SenseBox](https://sensebox.de/docs/lehrkraefte_senseBox_de.pdf) definierten grundlegenden Ziele des Microcontrollers und werden hier zitiert und ergänzt:
@@ -53,10 +60,6 @@ Insgesamt wurden folgende Hardware-Komponenten angeschafft und verwendet:
 * RGB-LEDs
 * Breadboards
 * Jumper Kabel
-
-### Webseite und Blog
-Webseite und Blog wurden mit Hilfe des cloudbasierten CMS wix.com erstellt und administriert. Alle Schüler\*innen hatten ihren eigenen Zugang und Rechte als Blog-Autor\*in.
-Die Webseite, in die der Blog-Teil eingebettet ist, wurde von uns Lehrkräften in Hinblick auf Inhalte und Struktur entwickelt.
 
 ## Struktur der Unterrichtsreihe
 
