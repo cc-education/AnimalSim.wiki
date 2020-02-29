@@ -12,8 +12,7 @@ Einheit        | Dauer           | Thema  | Material/ Aufgabenstellung  | Produk
 | ------------- |:-------------:| -----:| -----:|-----:|-----:|
 | 1      | 1 Doppelstunde | Die Sensorik der Wespe | [Blog-Artikel des NW-Kurses der Jahrgangsstufe 9](https://jacanthes.wixsite.com/tiersimulationen/blog/categories/biologie) zu den relevanten biologischen Daten einer Wespe und Zuordnung zu den SenseBox-Sensoren |  [Blog-Artikel "Sensorenplan"](https://jacanthes.wixsite.com/tiersimulationen/post/die-sensoren-der-wespe-und-wie-sie-sich-programmieren-lassen)| 
 * M: 1.1, 1.2, 1.3, 2.1, 2.2, 3.1, 4.1, 4.3, 6.1 
-* I: Argumentieren, Kommunizieren und Kooperieren, Informatik-Systeme, Informatik, Mensch und Gesellschaft 
-|
+* I: Argumentieren, Kommunizieren und Kooperieren, Informatik-Systeme, Informatik, Mensch und Gesellschaft|
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
