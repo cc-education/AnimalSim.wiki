@@ -1,3 +1,16 @@
+# Koordination eines fächerverbindenden, jahrgangsstufenübergreifenden Projektes
+An dem Projekt sind insgesamt drei sogenannte "Differenzierungs-Kurse" der Jahrgangsstufen 8 und 9 beteiligt. Der Schaffensprozess vollzog sich in drei wesentlichen aufeinander aufbauenden Stufen wie folgende Grafik illustriert: 
+![](https://github.com/cc-education/AnimalSim/blob/master/Arbeitsschritte.png) 
+
+Alle Kurse verfolgten gemeinsam folgende Unterrichtsziele:
+* Förderung der Umweltbildung
+* Sensibilisierung für die Auswirkung von veränderten Umweltbedingung auf Lebewesen unserer Lebenswelt
+* Erweiterung fächerübergreifender Denk- und Sichtweisen
+* Jahrgangsstufenübergreifende Kollaborationen
+* Umgang mit digitalen Medien und Werkzeugen 
+
+Besonders der Punkt "Umgang mit digitalen Medien und Werkzeugen" stand hier im Fokus: Die eigens für dieses Projekt programmierte Webseite mit eingebetteten Blog bildete eine schülerorientierte, leicht zu bedienende Plattform zum gemeinsamen kollaborativen Arbeiten über Fächer und Jahrgangsstufen hinweg.
+
 # NW-Kurs
 # Diff-IT (8)
 **Die Simulation der Sensorik einer Wespe wurde von dem Differenzierungskurs Informatik der Jahrgangsstufe 8 modelliert und mit Hilfe der SenseBox - einer Arduino-kompatiblen MCU - sowie zugehöriger, speziell für die Messung von Umweltdaten entwickelten Sensoren implementiert.**
@@ -12,11 +25,6 @@ Die Ziele der Unterrichtsreihe decken sich mit denen auf den [Seiten der SenseBo
 
 * Erlernen der Grundlagen der Programmierung (über den Informatikunterricht hinaus)
 * Eigenständige Erfassung und Auswertung von Umweltdaten
-* Förderung der Umweltbildung
-* Sensibilisierung für die Auswirkung von veränderten Umweltbedingung auf Lebewesen unserer Lebenswelt
-* Erweiterung fächerübergreifender Denk- und Sichtweisen
-* Jahrgangsstufenübergreifende Kollaborationen
-* Umgang mit digitalen Medien und Werkzeugen 
 
 ## Didaktische Konzeption
 Die 20 Schüler\*innen hatten zum Zeitpunkt der Durchführung erstmalig in ihrer Schulkariere seit fünf Monaten Informatik-Unterricht. Ihre Programmierkenntnisse sind deswegen als basal einzustufen. Mit Hilfe der Programmierumgebung Sonic Pi ("\Audible Programming\") hatten sie bereits den Einsatz von Kontrollstrukturen erlernt und eingesetzt. Die Verwendung von Variablen sowie die  Ausgabe von Strings haben sie im Rahmen des Projekts neu erlernt.
