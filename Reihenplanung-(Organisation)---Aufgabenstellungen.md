@@ -1,5 +1,12 @@
 # NW-Kurs
 # Diff-IT (8)
+Die Simulation der Sensorik einer Wespe wurde von dem Differenzierungskurs der Jahrgangsstufe 8 modelliert und mit Hilfe der SenseBox - einer Arduino-kompatiblen MCU - sowie zugehöriger, speziell für die Messung von Umweltdaten entwickelten Sensoren implementiert. 
+Die insgesamt 20 Schüler*innen verfügten über Programmierkenntnisse auf Einsteiger*innen-Niveau.
+Ihre Arbeitsschritte und Ergebnisse haben sie schriftlich in Form von Blog-Artikeln zusammengefasst und durch Screenshots und Bilder illustriert. Darüber hinaus können ihre (Teil-) Ergebnisse für die Wiederverwendung aus dem Blog herunter geladen werden.
+Die Unterrichtsreihe eignet sich aus diesem Grunde neben der Vermittlung relevanter informatorischer Inhalte gezielt für die Medienkompetenzförderung im Sinne des [Medienkompetenzrahmens NRW](https://medienkompetenzrahmen.nrw/medienkompetenzrahmen-nrw/): Alle sechs [Kompetenzbereiche](https://medienkompetenzrahmen.nrw/fileadmin/pdf/LVR_ZMB_MKR_Rahmen_A4_2019_06_Final.pdf) werden in hohem Maße Bereichen gestärkt.
+
+Mit Hilfe der Programmierumgebung Sonic Pi hatten sie bereits den Einsatz von Kontrollstrukturen erlernt und eingesetzt. Die Verwendung von Variablen sowie die  Ausgabe von Strings haben sie im Rahmen des Projekts neu erlernt.
+
 # Diff-IT (9)
 
 Der grobe Reihenverlauf des Differenzierungskurses der Jahrgangsstufe 9 war geprägt von einem extrem knappen Zeitplan. Da der Kurs von mir erst zum neuen Jahr übernommen werden konnte, waren insgesamt nur fünf Doppelstunden eingeplant - dank dem Sturmtief Sabine, durch das am stürmischen Montag alle Kölner Schulen geschlosse werden mussten, waren es im Endeffekt sogar nur vier Doppelstunden. Aus schulorganisatorischen Gründen konnte sogar - leider nur für einen Teil der Schüler\*innen - ein vier Stunden Block an einem Tag gesetzt werden, so dass der Ausfall durch Sabine kompensiert werden konnte.
