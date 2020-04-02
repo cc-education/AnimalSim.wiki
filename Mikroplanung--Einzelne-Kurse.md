@@ -22,7 +22,7 @@ Insgesamt wurden folgende Hardware-Komponenten für die Gruppenarbeit in fünf T
 Das zweite wichtige Argument für die Verwendung der SenseBox ist die nahezu intuitiv bedienbare _Arduino Blockly_-[Programmieroberfläche](https://blockly.sensebox.de/), die stabil und zuverlässig in allen Browsern als Web-App läuft.
 Selbst Schüler*innen ohne Vorkenntnisse können so problemlos in die Programmierung von Sensoren sowie einiger Aktoren (LEDs, Display, Audio und Stepper- bzw. Servo-Motor) einsteigen. Ein deutschsprachiges Tutorial in Form eines GitBooks begleitet die Schüler*innen sogar im eigenständigen Arbeiten. Der Quellcode wird gut sichtbar im rechten Fensterbereich angezeigt, sodass der Quellcode bereits während der Programmierung mit Blöcken in den Unterricht einbezogen werden kann.
 Die so programmierten "Sketche" können online kompiliert und leicht und unkompliziert per USB auf die SenseBox als .ino-Dateien übertragen werden. Auch das Speichern von Blöcken im XML-Format ist möglich.
-
+![](https://github.com/cc-education/AnimalSim/blob/master/Blockly%20Programmieroberfläche.jpg)
 
 
 # 3D-Modellierung & 3D-Druck 
