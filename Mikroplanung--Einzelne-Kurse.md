@@ -1,8 +1,27 @@
-# Sensorik 
+# Simulation von Verhaltensmustern von Wespen mittels Sensoren und Aktoren
 
-* Warum SenseBox
-* Warum Blockly
+Für die Realisierung der Simulation einer Wespe mittels eines Microcontrollers haben wir uns für die SenseBox entschieden. 
+Die SenseBox wurde von einem Forschungsteam am [Institut für Geoinformatik](https://www.uni-muenster.de/Geoinformatics/en/) der Uni Münster zur "Datenerhebung mit selbstgebauten Sensorstationen" entwickelt. Basierend auf Arduino Mikrokontrollern, Sensoren und Zubehör ist ein sogenanntes _Citizen Science Toolkit_ entstanden.
+Auf der Hersteller wird das Toolkit folgendermaßen zusammengefasst:
+> Die senseBox:edu ist ein Elektronikbausatz für Schulen, Universitäten und Bildungseinrichtungen, bei dem das Experimentieren und Programmieren unter Einsatz von Sensoren im Vordergrund steht. Neben einer programmierbaren Open-Source Mikrocontrollereinheit (MCU), die Arduino kompatibel ist, sind Sensoren, Bauteile zur Übertragung von Daten ins Internet und weiteres Zubehör im Lieferumfang enthalten. Mit der senseBox:edu können Grundlagen der Informatik an realen Problemstellungen aus dem gesamten MINT-Bereich erlernt sowie eigene Messgeräte für verschiedene Zwecke mit wenig Aufwand gebaut und programmiert werden. Sensoren für die Messung von verschiedenen Umweltphänomenen wie Temperatur, Luftfeuchtigkeit, Luftdruck, Beleuchtungsstärke, UV-Strahlung, Lautstärke, Distanzen (per Ultraschallsensor) sowie Neigung und Ausrichtung ermöglichen ein kreatives Arbeiten an einer Vielzahl von Fragestellungen.
 
+Erstes zentrales Argument für die Anschaffung des Systems sind die sechs analogen I/Os und die damit einhergehende Messgenauigkeit, die für die Simulation der natürlichen Sensoren einer Wespe nötig sind.
+ 
+Insgesamt wurden folgende Hardware-Komponenten für die Gruppenarbeit in fünf Teams (4 Schüler*innen pro Gruppe)angeschafft und verwendet:
+* Fünf SenseBox-MCUs
+* Fünf OLED-Displays
+* Luftdruck-Sensor
+* Bodenfeuchtigkeitssensor
+* Temperatur- und Luftfeuchtigkeitssensor
+* Feinstaubsensor
+* UV-/ Helligkeitssensor
+* RGB-LEDs
+* Breadboards
+* Jumper Kabel
+
+Das zweite wichtige Argument für die Verwendung der SenseBox ist die nahezu intuitiv bedienbare _Arduino Blockly_-Programmieroberfäche, die stabil und zuverlässig in allen Browsern als Web-App läuft.
+Selbst Schüler*innen ohne Vorkenntnisse können so problemlos in die Programmierung von Sensoren sowie einiger Aktoren (LEDs, Display, Audio und Stepper- bzw. Servo-Motor) einsteigen. Ein deutschsprachiges Tutorial in Form eines GitBooks begleitet die Schüler*innen sogar im eigenständigen Arbeiten. Der Quellcode wird gut sichtbar im rechten Fensterbereich angezeigt, sodass der Quellcode bereits während der Programmierung mit Blöcken in den Unterricht einbezogen werden kann.
+Die so programmierten "Sketche" können online kompiliert und leicht und unkompliziert per USB auf die SenseBox als .ino-Dateien übertragen werden. Auch das Speichern von Blöcken im XML-Format ist möglich.
 
 
 # 3D-Modellierung & 3D-Druck 
