@@ -1,4 +1,4 @@
-Die eigens für dieses Projekt aufgesetzte Webseite hatte verschiedene entscheidende Funktionen: 
+Die eigens für dieses Projekt aufgesetzte Webseite unter der URL [https://jacanthes.wixsite.com/tiersimulationen](https://jacanthes.wixsite.com/tiersimulationen) hatte verschiedene entscheidende Funktionen: 
 * Möglichkeit der Kollaboration verschiedener Lerngruppen, Fächer und Jahrgangsstufen 
 * zentrale Plattform zum Austausch von relevanten Informationen und Arbeitsschritten
 * Vernetzung aller Kooperationspartner 
