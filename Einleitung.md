@@ -1,4 +1,10 @@
-* Motivation/ Vision (Warum Wespe?)
-* Umsetzung (3 Kurse + Kooperationspartner)
-* Wettbewerb
-* Blog
+Im Zentrum der in Kollaboration der Autor*innen entwickelten und durchgeführten Unterrichtsidee "Tiersimulation mit Mikrocontroller und 3D-Druck" steht das Exponat einer Wespensimulation und eine dazugehörige selbst produzierte Projektwebseite.
+Ziel des Projekts war die Entwicklung eines Prototypen für eine Art Verhaltenstrainer im öffentlichen Raum, durch den Menschen das Verhalten einer Wespe besser verstehen können. In  direkter Interaktion mit dem Verhaltenssimulator  wird deutlich, wann eine Wespe Stress hat und eventuell zusticht.
+Die Wahl des Insekt fiel deshalb auf die Wespe, weil einerseits die Motivation zur eigenen Verhaltensänderung als Präventivmaßnahme vor schmerzhaften Stichen sehr hoch ist und andererseits ein Insekt ist, mit der Menschen tatsächlich häufig in Kontakt sind und die zur Lebenswelt der Schüler*innen gehört. 
+
+Das die Fächer Informatik, Biologie und Technik verbindende Projekt entstand in drei Lerngruppen des Differenzierungsbereichs, wobei die einzelnen Arbeitsbereiche aufgeteilt wurden:  Auf Basis der biologischen Daten des  NW-Diff-Kurses der Jahrgangsstufe 9 von Andrea Heiseler entwickelte der 8er Informatik-Diff-Kurs der Klasse 8 von Jacqueline Anthes die sensorzentrierte Programmierung mit einer Sensebox -  einer Art mikrocontrollerbasierter Station  zur Erhebung von Umweltdaten. Abgerundet wurde das Projekt durch ein unter der Leitung von Florian Haase 3D-gedrucktes Modell einer Wespe, das von den Schüler*innen des INF-Diff-Kurses der Jahrgangsstufe 9 entwickelt wurde. 
+
+Für den 3D-Druck kooperierten wir mit dem Makers Space der Stadtbibliothek Köln, das Schüler*innen-Labor der Rheinische FH unterstütze uns im Bereich Sensorik und das zdi-Zentrum Köln half bei der Vernetzung. Auf diese Weise erhielen Schüer*innen und Lehrkräfte nicht nur Tipps und Tricks durch fachkundige Studierende und Professoren, sondern auch (IT-)Infrastruktur der Rheinischen Fachhochschule.  Die gesamte Dokumentation wurde dabei von den Schüler*innen in Form  eines Blogs veröffentlicht. Dieser ist unter folgendem Link zu finden: https://jacanthes.wixsite.com/tiersimulationen. 
+Ein sechsminütiges, selbst produziertes Erklärvideo verschafft Interessierten einen schnellen Überblick über die Ergebnisse und einen Einblick in die Projektarbeit.
+
+
