@@ -1,4 +1,4 @@
-1. [Einleitung](https://github.com/cc-education/AnimalSim/wiki/Einleitung)
+1. [Überblick](https://github.com/cc-education/AnimalSim/wiki/Überblick)
 2. [Reihenplanung](https://github.com/cc-education/AnimalSim/wiki/Reihenplanung-(Organisation)---Aufgabenstellungen)
 3. [Mikroplanung/ Einzelne Kurse](https://github.com/cc-education/AnimalSim/wiki/Mikroplanung--Einzelne-Kurse)
 4. [Exponat](https://github.com/cc-education/AnimalSim/wiki/Exponat)
