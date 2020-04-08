@@ -1,10 +1,12 @@
 # Das Exponat auf einen Blick
 
-Abbildung 1: Die Vorderansicht des Exponats. Gut zu erkennen ist das 3D gedruckte Modell und die umfunktionierte Wahlbox. Ebenfalls direkt ersichtlich ist der Bodenfeuchtesensor und der Ultrschallentfernungssensor. 
 <img src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="300" />
 
-Abbildung 2: Die Rückansicht des Exponats. Hier sind auch die im Modell verbauten Sensoren - Temperatur und Luftfeuchtigkeit, Temperatur und Luftdruck und sichtbares/UV-Licht - erkennbar.
+Abbildung 1: Die Vorderansicht des Exponats. Gut zu erkennen ist das 3D gedruckte Modell und die umfunktionierte Wahlbox. Ebenfalls direkt ersichtlich ist der Bodenfeuchtesensor und der Ultrschallentfernungssensor. 
+
 <img s src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final_rueckansicht.jpg" height="300" />
+
+Abbildung 2: Die Rückansicht des Exponats. Hier sind auch die im Modell verbauten Sensoren - Temperatur und Luftfeuchtigkeit, Temperatur und Luftdruck und sichtbares/UV-Licht - erkennbar. Ein besonderes Augenmerk bildet die RGB-Led mit deren Hilfe die Ausgabe der Simulation visualisiert wird. 
 
 
 # Das Exponat im detailierten Prozess
@@ -32,4 +34,4 @@ Und drittens kann über einen transparenten Sockel die Sensorik und insbesondere
 
 ## Verbau der Sensorik 
 
-Nach dem ein passender Sockel gefunden war, konnte die Sensorik verbaut werden. Dabei wurde
+Nach dem ein passender Sockel gefunden war, konnte die Sensorik verbaut werden. Dabei wurde, wie im gesamten Projekt, die in informationstechnischen Kreisen zurecht weit verbreitete KISS-Philosophie beherzigt: _keep it simple, stupid_. Die gesamte Sensorik wurde mit Heißkleber am Exponat bzw. am Sockel befestigt. Der Bodenfeuchtesensor wiederum wurde direkt in der Kunststoffhülle der umfunktionierten Wahlbox positioniert. Dabei wurde mit Hilfe eines Multifunktionswerkzeugs ein kleiner Schlitz in das Kunststoff gefräst und der Sensor erneut mit Heißkleber fixiert. Die Verkabel erfolgte über die Rückseite des Sockels. Diese bildet eigentlich die Oberseite der Wahlbox, wodurch der bereits vorhandene (Einwurf-)Schlitz als Führung für das Kabelmanagement zweckentfremded werden konnte. 
