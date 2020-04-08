@@ -1,6 +1,6 @@
 # Das Exponat auf einen Blick
 
-![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg)
+![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg =250x)
 Abbildung 2: Die Vorderansicht des Exponats
 
 
@@ -8,7 +8,7 @@ Abbildung 2: Die Vorderansicht des Exponats
 Abbildung 2: Die Rückansicht des Exponats
 
 # Das Exponat im detailierten Prozess
-## Von Erfolgserlebnissen und Schwierigkeiten - 
+## Von Erfolgserlebnissen und Schwierigkeiten - Der Bau eines Sockels
 
 Die ursprünglich geplante Präsentation des Exponats beinhaltete einen 3D gedruckten Sockel. In diesem sollte die gesamte Sensoriksteuerung untergebracht werden. Die Außenwände dieses Sockels sollte wiederum den Projektitel und die wichtigsten Kooperationspartner zeigen. Auf dieser "Box" wiederum sollte auf einer Säule das eigentliche Exponat thronen (siehe Abbildung 3).  
 
@@ -29,3 +29,7 @@ Erstens war in diesem Fall das Einsatz-Leistungsverhältnis extrem gut. Neben de
 Zweitens steht auf diese Weise unser Modell stärker im Fokus. Wäre der Sockel ebenso mit einem 3D-Drucker produziert worden, wäre der 3D-Druck für einige Benutzer\*innen in den Vordergrund getreten. Unser interaktives Modell soll jedoch stets im Fokus stehen.
 
 Und drittens kann über einen transparenten Sockel die Sensorik und insbesondere die SenseBox als Herzstück des interaktiven Exponats besser präsentiert werden. Anders gesagt: Während es in einer 3D gedruckten Box versteckt worden wäre, ermöglicht eine transparente Box eine ansprechende Ausstellung der microntrollerorientierten Sensorik.
+
+## Verbau der Sensorik 
+
+Nach dem ein passender Sockel gefunden war, konnte die Sensorik verbaut werden. Dabei wurde
