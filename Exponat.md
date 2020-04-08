@@ -37,4 +37,10 @@ Zweitens steht auf diese Weise unser Modell stärker im Fokus. Wäre der Sockel 
 Und drittens kann über einen transparenten Sockel die Sensorik und insbesondere die SenseBox als Herzstück des interaktiven Exponats besser präsentiert werden. Anders gesagt: Während es in einer 3D gedruckten Box versteckt worden wäre, ermöglicht eine transparente Box eine ansprechende Ausstellung der microntrollerorientierten Sensorik.
 
 
-Dabei wurde, wie im gesamten Projekt, die in informationstechnischen Kreisen zurecht weit verbreitete KISS-Philosophie beherzigt: _keep it simple, stupid_. Die gesamte Sensorik wurde mit Heißkleber am Exponat bzw. am Sockel befestigt. Der Bodenfeuchtesensor wiederum wurde direkt in der Kunststoffhülle der umfunktionierten Wahlbox positioniert. Dabei wurde mit Hilfe eines Multifunktionswerkzeugs ein kleiner Schlitz in das Kunststoff gefräst und der Sensor erneut mit Heißkleber fixiert. Die Verkabelung erfolgte über die Rückseite des Sockels. Diese bildet eigentlich die Oberseite der Wahlbox, wodurch der bereits vorhandene (Einwurf-)Schlitz als Führung für das Kabelmanagement zweckentfremded werden konnte. 
+Beim Verbau der Sensorik wurde, wie im gesamten Projekt, die in informationstechnischen Kreisen zurecht weit verbreitete KISS-Philosophie beherzigt: _keep it simple, stupid_. Die gesamte Sensorik wurde mit Heißkleber am Exponat bzw. am Sockel befestigt. Der Bodenfeuchtesensor wiederum wurde direkt in der Kunststoffhülle der umfunktionierten Wahlbox positioniert. Dabei wurde mit Hilfe eines Multifunktionswerkzeugs ein kleiner Schlitz in das Kunststoff gefräst und der Sensor erneut mit Heißkleber fixiert. 
+
+Die Verkabelung wiederum erfolgte über die sich öffnende Rückseite des Sockels. Dies hat gleich mehrere Vorteile: 
+
+Erstens bildet die Rückseite unsere Exponats eigentlich die Oberseite der Wahlbox, wodurch der bereits vorhandene und später noch größer gefräste (Einwurf-)Schlitz als Führung für das Kabelmanagement zweckentfremded werden konnte. 
+
+Zweitens ist auf diese Weise das Innenleben direkt und leicht zur Verkabelung und Modizierung durch unsere Schüler\*innen zugänglich. Da die Halterungen der MCU und des Feinstaubssensors einfache Gewindestangen sind, die an der öffnenbaren Rückseite befestigt sind, wird beim Öffnen des Exponatssockel "autoamtisch" die MCU und der Feinstaubsensor mit herausgezogen. 
