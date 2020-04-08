@@ -43,4 +43,4 @@ Die Verkabelung wiederum erfolgte über die sich öffnende Rückseite des Sockel
 
 Erstens bildet die Rückseite unsere Exponats eigentlich die Oberseite der Wahlbox, wodurch der bereits vorhandene und später noch größer gefräste (Einwurf-)Schlitz als Führung für das Kabelmanagement zweckentfremded werden konnte. 
 
-Zweitens ist auf diese Weise das Innenleben direkt und leicht zur Verkabelung und Modizierung durch unsere Schüler\*innen zugänglich. Da die Halterungen der MCU und des Feinstaubssensors einfache Gewindestangen sind, die an der öffnenbaren Rückseite befestigt sind, wird beim Öffnen des Exponatssockel "autoamtisch" die MCU und der Feinstaubsensor mit herausgezogen. 
+Zweitens ist auf diese Weise das Innenleben direkt und leicht zur Verkabelung, Modizierung und Wartung durch unsere Schüler\*innen zugänglich. Da die Halterungen der MCU und des Feinstaubssensors einfache Gewindestangen sind, die an der öffnenbaren Rückseite befestigt sind, wird beim Öffnen des Exponatssockel "autoamtisch" die MCU und der Feinstaubsensor mit herausgezogen. 
