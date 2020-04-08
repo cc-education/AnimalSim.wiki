@@ -1,5 +1,12 @@
 # Das Exponat auf einen Blick
 
+<style>
+.rechts {
+float: right;
+margin-left: 10px;
+} 
+</style>
+
 <img style="float: left; margin-right: 10px;" src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="200" /><p>Text ....</p> 
 
 
