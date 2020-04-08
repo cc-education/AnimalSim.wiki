@@ -1,7 +1,7 @@
 # Das Exponat auf einen Blick
 
 Abbildung 1: Die Vorderansicht des Exponats. Gut zu erkennen ist das 3D gedruckte Modell und die umfunktionierte Wahlbox. Ebenfalls direkt ersichtlich ist der Bodenfeuchtesensor und der Ultrschallentfernungssensor. 
-<img s src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="300" />
+<img s style="float: right; margin-left: 10px;" src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="300" />
 
 Abbildung 2: Die Rückansicht des Exponats. Hier sind auch die im Modell verbauten Sensoren - Temperatur und Luftfeuchtigkeit, Temperatur und Luftdruck und sichtbares/UV-Licht - erkennbar.
 <img s src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final_rueckansicht.jpg" height="300" />
