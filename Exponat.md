@@ -1,18 +1,11 @@
 # Das Exponat auf einen Blick
 
-<style>
-.rechts {
-float: right;
-margin-left: 10px;
-} 
-</style>
-
-<img style="float: left; margin-right: 10px;" src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="200" /><p>Text ....</p> 
+<img s src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="300" />
+Abbildung 1: Die Vorderansicht des Exponats. Gut zu erkennen ist das 3D gedruckte Modell und die umfunktionierte Wahlbox. Ebenfalls direkt ersichtlich ist der Bodenfeuchtesensor und der Ultrschallentfernungssensor. 
 
 
-
-![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final_rueckansicht.jpg)
-Abbildung 2: Die Rückansicht des Exponats
+<img s src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final_rueckansicht.jpg" height="300" />
+Abbildung 2: Die Rückansicht des Exponats. Hier sind auch die im Modell verbauten Sensoren - Temperatur und Luftfeuchtigkeit, Temperatur und Luftdruck und sichtbares/UV-Licht - erkennbar.
 
 # Das Exponat im detailierten Prozess
 ## Von Erfolgserlebnissen und Schwierigkeiten - Der Bau eines Sockels
