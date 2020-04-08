@@ -1,9 +1,7 @@
 # Das Exponat auf einen Blick
 
+<img style="float: left; margin-right: 10px;" src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="200" /><p>Text ....</p> 
 
-<img src="https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg" height="200" />
-![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final.jpg =250x)
-Abbildung 2: Die Vorderansicht des Exponats
 
 
 ![](https://raw.githubusercontent.com/cc-education/AnimalSim/master/exponat_final_rueckansicht.jpg)
