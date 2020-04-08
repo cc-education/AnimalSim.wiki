@@ -19,18 +19,21 @@ Abbildung 3: Das ursprüngliches Design des Sockels. Der 3D-Druck hätte jedoch 
 
 Der Druck dieses Sockels hätte allerdings zwischen 14 Stunden (für den 3D-Drucker unseres Kooperationspartners Stadtbibliothek Köln) und 2 Tagen und 8 Stunden (heimischer amateuerhafter 3D-Drucker) gedauert, sodass aus Zeit- und sicherheitstechnischen Gründen auf einen 3D gedruckten Sockel verzichtet werden musste. 
 
-Ein neuer Ansatz wurde aber schnell: eine handelsübliche transparente "Wahblox". Diese konnte unkompliziert bestellt und für unsere Zwecke angepasst werden (siehe Abbildung 4).
+Ein neuer Ansatz wurde aber schnell: eine handelsübliche transparente "Wahblox". Diese konnte unkompliziert bestellt und für unsere Zwecke angepasst werden.
 
 
 
 ## Verbau der Sensorik - von der Wahlbox zum Exponat 
 
+Neben der einfachen Beschaffung und dem geringen Preis bietet diese Änderung der ursprünglich geplanten Präsentation zudem jede Menge Chancen.  
+
 ![neuer_Versuch](https://raw.githubusercontent.com/cc-education/AnimalSim/master/IMG_0779_klein.jpg)
 Abbildung 4: Zwischenstand des Exponats. Die Wahlbox für unsere Zwecke angepasst. Die MCU der Sensebox und der Feinstaubsensor wurden "frei-schwebend" montiert, um sie in Szene zu setzen. Das Modell wiederum wurde auf der Box montiert. Die Sensorik wurde in diesem Schritt weder montiert noch verkabelt. 
 
-Diese Änderung der ursprünglich geplanten Präsentation bietete zudem jede Menge Chancen:
 Erstens war in diesem Fall das Einsatz-Leistungsverhältnis extrem gut. Neben der einfachen Beschaffung, konnte die Box, die aus Kunststoff besteht, mit einfachsten Mitteln - Dremel, einige Gewindestangen und Muttern - für unsere Zwecke angepasst werden. 
+
 Zweitens steht auf diese Weise unser Modell stärker im Fokus. Wäre der Sockel ebenso mit einem 3D-Drucker produziert worden, wäre der 3D-Druck für einige Benutzer\*innen in den Vordergrund getreten. Unser interaktives Modell soll jedoch stets im Fokus stehen.
+
 Und drittens kann über einen transparenten Sockel die Sensorik und insbesondere die SenseBox als Herzstück des interaktiven Exponats besser präsentiert werden. Anders gesagt: Während es in einer 3D gedruckten Box versteckt worden wäre, ermöglicht eine transparente Box eine ansprechende Ausstellung der microntrollerorientierten Sensorik.
 
 
