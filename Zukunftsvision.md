@@ -15,6 +15,8 @@ Ein weiterer Kandidat für eine mögliche Tiersimulation, der häufig missversta
 In diesem Fall würde daher auch die Fragestellung weit verschoben. Es ginge nicht mehr um eine Stechprävention (oder nicht nur), sondern vielmehr darum, unter welchen Bedingungen Ameisen angelockt werden.
 
 
+Diese einfachen Entwicklungsperspektiven zeigen bereits das enorme Potenzial von Tiersimulation, das es in Zukunft zu entdecken und zu erforschen gilt.
+
 Notizen: 
 * Weitere Lebewesen (z. B. andere "Stechinsekten")
 * Kritische Reflexion, etc.
