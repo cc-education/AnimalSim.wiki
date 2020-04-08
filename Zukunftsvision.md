@@ -9,7 +9,12 @@ Aber auch Schwierigkeiten konnte durch die kleine Gruppe schnell ausgemacht werd
 
 # Entwicklung weiterer, neuer Simulationen
 
-Auch die Entwicklung weiterer Tiersimulation wäre eine 
+Auch die Entwicklung weiterer Tiersimulation wäre eine gute Möglichkeit auf interaktive Art und Weise Menschen nicht nur für spezielle Tierarten zu sensibilisieren, sondern auch zu begeistern. Neben anderen Stechinsekten kommen hier auch andere für das Ökosystem wichtige Tierarten, bzw. Insektenart in Betracht. Exemplarisch möchte ich eine weitere Tierart in den Blick nehmen: 
 
+Ein weiterer Kandidat für eine mögliche Tiersimulation, der häufig missverstanden, aber unentbehrlich für unser von Waldstücken dominierten Umwelt ist, wären Ameisen. Dieses Mitglied der Familie der Insekten stört häufig nicht nur bei Picknicks, sondern kann auch größere Schäde in einem Haus anrichten. Dabei werden die Tiere häufig durch unsachgemäß gelagerte Lebensmittel angelockt.
+In diesem Fall würde daher auch die Fragestellung weit verschoben. Es ginge nicht mehr um eine Stechprävention (oder nicht nur), sondern vielmehr darum, unter welchen Bedingungen Ameisen angelockt werden.
+
+
+Notizen: 
 * Weitere Lebewesen (z. B. andere "Stechinsekten")
 * Kritische Reflexion, etc.
